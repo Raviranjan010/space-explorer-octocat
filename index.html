@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Space Explorer Octocat — GitHub Octodex Fan Art</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <div class="stars" id="stars"></div>
+
+  <header class="site-header">
+    <div class="badge">GitHub Drawing Contest Entry</div>
+    <h1>Space Explorer<br><span>Octocat</span></h1>
+    <p class="subtitle">Mission designation: <code>OCTOCAT-1</code> &nbsp;·&nbsp; Orbit: 408 km &nbsp;·&nbsp; Status: <span class="status-ok">nominal</span></p>
+  </header>
+
+  <main>
+
+    <section class="art-frame">
+      <div class="scanline-overlay"></div>
+      <div class="octocat-wrap" id="octowrap">
+        <img src="assets/octocat.svg" alt="Space Explorer Octocat illustration" id="octocat-img" draggable="false"/>
+        <div class="orbit-ring ring-1"></div>
+        <div class="orbit-ring ring-2"></div>
+      </div>
+      <div class="hud">
+        <div class="hud-item"><span class="label">O₂</span><span class="value green" id="o2">98%</span></div>
+        <div class="hud-item"><span class="label">ALT</span><span class="value blue">408 km</span></div>
+        <div class="hud-item"><span class="label">TEMP</span><span class="value amber">21.4°C</span></div>
+        <div class="hud-item"><span class="label">VEL</span><span class="value blue">7.66 km/s</span></div>
+      </div>
+    </section>
+
+    <section class="about">
+      <h2>About this variant</h2>
+      <p>
+        The <strong>Space Explorer Octocat</strong> is a fully custom variant imagining GitHub's beloved mascot as an astronaut
+        adrift in deep space. Eight tentacles — each tipped with a star — drift in zero gravity. The chest panel
+        displays live telemetry, and the mission patch reads <em>GH × NASA</em>. The visor glare and freckles
+        keep that classic Octocat warmth even at 408 km above Earth.
+      </p>
+
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="feature-icon">🪐</div>
+          <h3>Zero-gravity tentacles</h3>
+          <p>Eight arms floating freely — each star-tipped, catching the light of distant suns.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🔭</div>
+          <h3>Mission patch</h3>
+          <p>Chest-mounted GitHub logo patch, bolted to a white EVA suit with full life-support panel.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🌌</div>
+          <h3>Deep space backdrop</h3>
+          <p>Hand-placed star field, ringed purple planet, and a small blue moon complete the scene.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">📡</div>
+          <h3>Live HUD telemetry</h3>
+          <p>Animated readouts for O₂, altitude, temperature and velocity — just like the real ISS.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="tech">
+      <h2>How it was made</h2>
+      <div class="tech-list">
+        <div class="tag">SVG</div>
+        <div class="tag">HTML5</div>
+        <div class="tag">CSS3 animations</div>
+        <div class="tag">Vanilla JS</div>
+        <div class="tag">No frameworks</div>
+        <div class="tag">No libraries</div>
+      </div>
+      <p>
+        Every shape — helmet, tentacles, suit, planets, stars — is drawn in raw SVG using
+        <code>&lt;ellipse&gt;</code>, <code>&lt;path&gt;</code>, <code>&lt;circle&gt;</code> and
+        <code>&lt;rect&gt;</code> elements. No image editors, no AI generation, no SVG libraries.
+        The interactive HUD is pure JavaScript. The floating animation is CSS keyframes only.
+      </p>
+    </section>
+
+    <section class="download-section">
+      <h2>Get the artwork</h2>
+      <p>Right-click the image above and save, or download the raw SVG.</p>
+      <a href="assets/octocat.svg" download="space-explorer-octocat.svg" class="btn-download">
+        Download SVG
+      </a>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Created for the <a href="https://octodex.github.com/" target="_blank">GitHub Octodex</a> fan art contest &nbsp;·&nbsp; Hand-coded with love and spaceflight anxiety</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
